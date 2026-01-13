@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Hannatu Fibroid Support Foundation</title>
+    <meta name="description" content="Get in touch with Hannatu Fibroid Support Foundation. Find our office address, phone number, email, and social media links. Send us a message.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'hfsf-navy': '#1A2A47',
+                        'hfsf-pink': '#E74C8B',
+                        'hfsf-light-gray': '#F8F9FA',
+                        'hfsf-text': '#333333',
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .hamburger-menu {
+            display: none;
+        }
+        @media (max-width: 767px) {
+            .hamburger-menu {
+                display: block;
+            }
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: #1A2A47; /* hfsf-navy */
+                z-index: 10;
+            }
+            .nav-links.active {
+                display: flex;
+            }
+            .nav-links a {
+                padding: 1rem;
+                text-align: center;
+                border-bottom: 1px solid rgba(255,255,255,0.1);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-hfsf-text bg-hfsf-light-gray leading-relaxed">
+    <!-- Header -->
+    <header class="bg-hfsf-navy text-white shadow-md">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center relative">
+            <a href="index.html" class="text-2xl font-bold text-hfsf-pink">HFSF</a>
+            <div class="md:hidden">
+                <button id="menu-button" class="hamburger-menu text-white focus:outline-none" aria-label="Toggle navigation">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+            <div id="nav-links" class="nav-links hidden md:flex md:items-center md:space-x-6">
+                <a href="index.html" class="hover:text-hfsf-pink transition-colors duration-300">Home</a>
+                <a href="about.html" class="hover:text-hfsf-pink transition-colors duration-300">About Us</a>
+                <a href="fibroid.html" class="hover:text-hfsf-pink transition-colors duration-300">About Fibroid</a>
+                <a href="programs.html" class="hover:text-hfsf-pink transition-colors duration-300">Programs</a>
+                <a href="get-help.html" class="hover:text-hfsf-pink transition-colors duration-300">Get Help</a>
+                <a href="donate.html" class="bg-hfsf-pink text-white px-4 py-2 rounded-full hover:bg-pink-600 transition-colors duration-300">Donate</a>
+                <a href="volunteer.html" class="hover:text-hfsf-pink transition-colors duration-300">Volunteer</a>
+                <a href="news.html" class="hover:text-hfsf-pink transition-colors duration-300">News & Events</a>
+                <a href="contact.html" class="hover:text-hfsf-pink transition-colors duration-300">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h1 class="text-4xl md:text-5xl font-bold text-hfsf-navy mb-8 text-center">Contact Hannatu Fibroid Support Foundation</h1>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-12">We are here to listen, support, and connect. Whether you have questions, need assistance, or wish to partner with us, please don't hesitate to reach out.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-12">
+                    <!-- Contact Information -->
+                    <div class="bg-hfsf-light-gray p-8 rounded-lg shadow-md">
+                        <h2 class="text-3xl font-bold text-hfsf-pink mb-4">Get in Touch</h2>
+                        <div class="space-y-4 text-lg">
+                            <p><strong>Office Address:</strong><br>No. 264, Opposite Keystone Bank, Maiduguri Road, Hotoro Tsamiyar Mashaya, Kano State, Nigeria</p>
+                            <p><strong>Phone:</strong> <a href="tel:+2348069288927" class="text-hfsf-navy hover:text-hfsf-pink transition-colors duration-300">0806 928 8927</a></p>
+                            <p><strong>Email:</strong> <a href="mailto:info@hfsf.org" class="text-hfsf-navy hover:text-hfsf-pink transition-colors duration-300">info@hfsf.org</a></p>
+                            <div class="flex items-center space-x-4 mt-6">
+                                <p class="font-semibold">Follow Us:</p>
+                                <a href="https://instagram.com/hannatu_fibroid_foundation" target="_blank" rel="noopener noreferrer" class="text-hfsf-navy hover:text-hfsf-pink transition-colors duration-300" aria-label="Instagram">
+                                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path fill-rule="evenodd" d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.63 3.35.324 4.119c-.297.769-.498 1.64-.558 2.918-.058 1.28-.073 1.664-.073 4.999s.015 3.72.072 4.999c.06 1.278.261 2.148.558 2.917.306.789.717 1.459 1.384 2.126.667.666 1.336 1.077 2.125 1.384.769.297 1.64.498 2.918.558 1.28.058 1.664.073 4.999.073s3.72-.015 4.999-.072c1.278-.06 2.148-.261 2.917-.558.789-.306 1.459-.717 2.126-1.384.666-.667 1.077-1.336 1.384-2.125.297-.769.498-1.64.558-2.918.058-1.28.073-1.664.073-4.999s-.015-3.72-.072-4.999c-.06-1.278-.261-2.148-.558-2.917-.306-.789-.717-1.459-1.384-2.126-.667-.666-1.336-1.077-2.125-1.384-.769-.297-1.64-.498-2.918-.558C15.333.015 14.945 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.423.42.173.645.376.92.659.275.283.477.508.659.92.174.422.368 1.057.423 2.227.056 1.265.07 1.647.07 4.85s-.014 3.585-.07 4.85c-.055 1.17-.249 1.805-.423 2.227-.173.42-.376.645-.659.92-.283.275-.508.477-.92.659-.422.174-1.057.368-2.227.423-1.265.056-1.647.07-4.85.07s-3.585-.014-4.85-.07c-1.17-.055-1.805-.249-2.227-.423-.42-.173-.645-.376-.92-.659-.275-.283-.477-.508-.659-.92-.174-.422-.368-1.057-.423-2.227-.056-1.265-.07-1.647-.07-4.85s.014-3.585.07-4.85c.055-1.17.249-1.805.423-2.227.173-.42.376-.645.659-.92.283-.275.508-.477.92-.659.422-.174 1.057-.368 2.227-.423C8.415 2.176 8.797 2.16 12 2.16zm0 3.635c-3.414 0-6.175 2.76-6.175 6.175s2.76 6.175 6.175 6.175 6.175-2.76 6.175-6.175-2.76-6.175-6.175-6.175zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0-.795-.644-1.44-1.44-1.44s-1.44.644-1.44 1.44.644 1.44 1.44 1.44 1.44-.644 1.44-1.44z"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="bg-hfsf-light-gray p-8 rounded-lg shadow-md">
+                        <h2 class="text-3xl font-bold text-hfsf-pink mb-4">Send Us a Message</h2>
+                        <form action="#" method="POST" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-lg font-medium text-hfsf-navy">Your Name</label>
+                                <input type="text" id="name" name="name" class="mt-1 block w-full p-3 border border-gray-300 rounded-md shadow-sm focus:ring-hfsf-pink focus:border-hfsf-pink" placeholder="Enter your name" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-lg font-medium text-hfsf-navy">Your Email</label>
+                                <input type="email" id="email" name="email" class="mt-1 block w-full p-3 border border-gray-300 rounded-md shadow-sm focus:ring-hfsf-pink focus:border-hfsf-pink" placeholder="Enter your email" required>
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-lg font-medium text-hfsf-navy">Subject</label>
+                                <input type="text" id="subject" name="subject" class="mt-1 block w-full p-3 border border-gray-300 rounded-md shadow-sm focus:ring-hfsf-pink focus:border-hfsf-pink" placeholder="Subject of your message" required>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-lg font-medium text-hfsf-navy">Your Message</label>
+                                <textarea id="message" name="message" rows="5" class="mt-1 block w-full p-3 border border-gray-300 rounded-md shadow-sm focus:ring-hfsf-pink focus:border-hfsf-pink" placeholder="How can we help you?" required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-hfsf-pink text-white px-6 py-3 rounded-full text-lg font-semibold hover:bg-pink-600 transition-colors duration-300 shadow-lg">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="mt-12">
+                    <h2 class="text-3xl font-bold text-hfsf-navy mb-6 text-center">Find Us on the Map</h2>
+                    <div class="relative h-96 bg-gray-200 rounded-lg shadow-md overflow-hidden">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.326819448831!2d8.530000000000001!3d11.977000000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x11b84f0000000001%3A0x11b84f0000000001!2sKeystone%20Bank%2C%20Maiduguri%20Rd%2C%20Hotoro%20Tsamiyar%20Mashaya%2C%20Kano%20State!5e0!3m2!1sen!2sng!4v1700000000000!5m2!1sen!2sng"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="HFSF Office Location">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-hfsf-navy text-white py-10">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-xl font-semibold mb-4 text-hfsf-pink">Hannatu Fibroid Support Foundation</h3>
+                <p class="text-sm">Empowering women through awareness, support, and access to fibroid treatment across Nigeria.</p>
+                <div class="mt-4 flex space-x-4">
+                    <a href="https://instagram.com/hannatu_fibroid_foundation" target="_blank" rel="noopener noreferrer" class="text-white hover:text-hfsf-pink transition-colors duration-300" aria-label="Instagram">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.63 3.35.324 4.119c-.297.769-.498 1.64-.558 2.918-.058 1.28-.073 1.664-.073 4.999s.015 3.72.072 4.999c.06 1.278.261 2.148.558 2.917.306.789.717 1.459 1.384 2.126.667.666 1.336 1.077 2.125 1.384.769.297 1.64.498 2.918.558 1.28.058 1.664.073 4.999.073s3.72-.015 4.999-.072c1.278-.06 2.148-.261 2.917-.558.789-.306 1.459-.717 2.126-1.384.666-.667 1.077-1.336 1.384-2.125.297-.769.498-1.64.558-2.918.058-1.28.073-1.664.073-4.999s-.015-3.72-.072-4.999c-.06-1.278-.261-2.148-.558-2.917-.306-.789-.717-1.459-1.384-2.126-.667-.666-1.336-1.077-2.125-1.384-.769-.297-1.64-.498-2.918-.558C15.333.015 14.945 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.423.42.173.645.376.92.659.275.283.477.508.659.92.174.422.368 1.057.423 2.227.056 1.265.07 1.647.07 4.85s-.014 3.585-.07 4.85c-.055 1.17-.249 1.805-.423 2.227-.173.42-.376.645-.659.92-.283.275-.508.477-.92.659-.422.174-1.057.368-2.227.423-1.265.056-1.647.07-4.85.07s-3.585-.014-4.85-.07c-1.17-.055-1.805-.249-2.227-.423-.42-.173-.645-.376-.92-.659-.275-.283-.477-.508-.659-.92-.174-.422-.368-1.057-.423-2.227-.056-1.265-.07-1.647-.07-4.85s.014-3.585.07-4.85c.055-1.17.249-1.805.423-2.227.173-.42.376-.645.659-.92.283-.275.508-.477.92-.659.422-.174 1.057-.368 2.227-.423C8.415 2.176 8.797 2.16 12 2.16zm0 3.635c-3.414 0-6.175 2.76-6.175 6.175s2.76 6.175 6.175 6.175 6.175-2.76 6.175-6.175-2.76-6.175-6.175-6.175zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0-.795-.644-1.44-1.44-1.44s-1.44.644-1.44 1.44.644 1.44 1.44 1.44 1.44-.644 1.44-1.44z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-xl font-semibold mb-4 text-hfsf-pink">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="about.html" class="hover:text-hfsf-pink transition-colors duration-300">About Us</a></li>
+                    <li><a href="fibroid.html" class="hover:text-hfsf-pink transition-colors duration-300">About Fibroid</a></li>
+                    <li><a href="programs.html" class="hover:text-hfsf-pink transition-colors duration-300">Our Programs</a></li>
+                    <li><a href="get-help.html" class="hover:text-hfsf-pink transition-colors duration-300">Get Help</a></li>
+                    <li><a href="donate.html" class="hover:text-hfsf-pink transition-colors duration-300">Donate</a></li>
+                    <li><a href="volunteer.html" class="hover:text-hfsf-pink transition-colors duration-300">Volunteer</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-xl font-semibold mb-4 text-hfsf-pink">Contact Us</h3>
+                <p class="text-sm">No. 264, Opposite Keystone Bank, Maiduguri Road, Hotoro Tsamiyar Mashaya, Kano State, Nigeria</p>
+                <p class="text-sm mt-2">Phone: <a href="tel:+2348069288927" class="hover:text-hfsf-pink transition-colors duration-300">0806 928 8927</a></p>
+                <p class="text-sm mt-2">Email: <a href="mailto:info@hfsf.org" class="hover:text-hfsf-pink transition-colors duration-300">info@hfsf.org</a></p>
+            </div>
+        </div>
+        <div class="text-center mt-8 text-sm border-t border-gray-700 pt-6">
+            &copy; 2023 Hannatu Fibroid Support Foundation. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const menuButton = document.getElementById('menu-button');
+        const navLinks = document.getElementById('nav-links');
+
+        menuButton.addEventListener('click', () => {
+            navLinks.classList.toggle('hidden');
+            navLinks.classList.toggle('flex');
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

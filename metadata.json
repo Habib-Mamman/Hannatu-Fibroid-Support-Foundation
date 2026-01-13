@@ -1,0 +1,22 @@
+{
+  "name": "Hannatu Fibroid Support Foundation Website",
+  "description": "Website for Hannatu Fibroid Support Foundation (HFSF), an NGO providing support and awareness for women with fibroids in Nigeria.",
+  "entry": "index.html",
+  "multiPage": true,
+  "files": [
+    "index.html",
+    "about.html",
+    "fibroid.html",
+    "programs.html",
+    "get-help.html",
+    "donate.html",
+    "volunteer.html",
+    "news.html",
+    "contact.html",
+    "metadata.json"
+  ],
+  "tailwind": {
+    "source": "play-cdn"
+  },
+  "generatedAt": "2023-11-15T12:00:00Z"
+}
